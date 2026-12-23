@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Портфоліо Василя Тігая</title>
-<meta name="description" content="Василь Тігай, магістр з програмного забезпечення. ШІ-розробка, боти, автоматизація, сайти, AI-відео, моушн і 3D.">
+<meta name="description" content="Василь Тігай, магістр з програмного забезпечення. Розробка програм, боти, автоматизація, сайти, AI-відео, моушн і 3D.">
 <meta property="og:title" content="Василь Тігай, портфоліо">
-<meta property="og:description" content="ШІ-розробка, боти, автоматизація, сайти, AI-відео, моушн і 3D.">
+<meta property="og:description" content="Розробка програм, боти, автоматизація, сайти, AI-відео, моушн і 3D.">
 <meta property="og:image" content="https://vasyl-tihai.github.io/portfolio/wallpaper-1-panel.jpg">
 <meta property="og:type" content="website">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -41,6 +41,7 @@ figcaption{margin-top:10px}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin:0;padding-top:24px;padding-bottom:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .facts dt{color:var(--muted);font-size:15px}.facts dd{margin:2px 0 0;font:600 20px/1.3 Geologica,sans-serif}
 section{padding-top:72px}
+.contacts{grid-template-columns:repeat(3,auto);justify-content:start;gap:20px 56px;margin-top:24px;border-bottom:0}
 .intro{max-width:68ch;margin-top:12px;color:var(--muted)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px;margin-top:24px}
 .two h3{margin-bottom:6px}
@@ -61,7 +62,7 @@ th{width:230px;padding-right:24px;font-weight:600}
 .end{margin-top:72px;padding:40px 0 56px;border-top:1px solid var(--line)}
 .end p{max-width:68ch;margin-top:10px}
 @media(max-width:900px){.hero{grid-template-columns:1fr;gap:32px;padding-top:28px;padding-bottom:36px}.facts{grid-template-columns:1fr 1fr}.reel{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){.wrap{padding-left:18px;padding-right:18px}.two,.grid,.list,.reel{grid-template-columns:1fr}section{padding-top:52px}
+@media(max-width:640px){.contacts{grid-template-columns:1fr}.wrap{padding-left:18px;padding-right:18px}.two,.grid,.list,.reel{grid-template-columns:1fr}section{padding-top:52px}
 .photo{width:104px;height:104px}th,td{display:block;width:auto}th{padding-bottom:0}td{border:0;padding-top:2px}.lead{font-size:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -74,8 +75,8 @@ th{width:230px;padding-right:24px;font-weight:600}
       <p>Чернівці, працюю віддалено<br>Магістр з програмного забезпечення</p>
     </div>
     <h1>Василь Тігай</h1>
-    <p class="lead">Роблю програми, боти, сайти й відео за допомогою ШІ-інструментів. Щодня працюю в Claude Code: ставлю задачу, перевіряю код, запускаю і доводжу до здачі замовнику.</p>
-    <div class="links"><a class="btn" href="#dev">Дивитися роботи</a><a href="https://freelancehunt.com/freelancer/vasiltitihai.html">Профіль і відгуки на Freelancehunt</a></div>
+    <p class="lead">Розробляю програми, боти й сайти, роблю відео, моушн і 3D. Веду проєкт повністю: уточнюю задачу, розробляю, перевіряю, запускаю і здаю замовнику.</p>
+    <div class="links"><a class="btn" href="#dev">Дивитися роботи</a><a href="#contact">Контакти</a><a href="https://freelancehunt.com/freelancer/vasiltitihai.html">Профіль і відгуки на Freelancehunt</a></div>
   </div>
   <figure><img src="gymlog-hero.jpg" width="1185" height="1052" alt="Три екрани застосунку Gym Log: тренування дня, рецепт, календар вітамінів">
   <figcaption>Gym Log, щоденник тренувань. Працював над застосунком, який відкривається без інтернету: тренування, таймер, калорії, рецепти, нагадування. Android-версія на закритому тестуванні в Google Play. JavaScript, PWA.</figcaption></figure>
@@ -92,15 +93,15 @@ th{width:230px;padding-right:24px;font-weight:600}
 <section id="about">
   <h2>Про мене</h2>
   <div class="two">
-    <div><h3>Освіта</h3><p>Магістр з програмного забезпечення, Чернівецький національний університет імені Юрія Федьковича, 2016 рік. Диплом є.</p></div>
+    <div><h3>Освіта</h3><p>Магістр з програмного забезпечення, Чернівецький національний університет імені Юрія Федьковича, 2016 рік.</p></div>
     <div><h3>Досвід</h3><p>Працюю переважно на фрилансі: сам спілкуюся із замовником, уточнюю задачу, роблю, здаю і підтримую після здачі. Паралельно консультую команду <a href="https://www.autocut.com/en/">AutoCut</a> і беру участь у наукових дослідженнях із застосуванням ШІ.</p></div>
-    <div><h3>Як працюю з ШІ</h3><p>Для кожного проєкту веду файл правил, великі задачі ділю між субагентами, повторювані дії виношу в хуки. Код запускаю й перевіряю до того, як показати замовнику.</p></div>
-    <div><h3>Що шукаю</h3><p>Віддалену роботу на 30–40 годин на тиждень: вайб-кодинг і ШІ-розробка, автоматизація, веб, AI-відео, моушн і 3D. Готовий виконати тестове завдання.</p></div>
+    <div><h3>Як працюю</h3><p>Великі задачі ділю на етапи, для кожного проєкту веду документацію та історію змін. Код запускаю й перевіряю до того, як показати замовнику.</p></div>
+    <div><h3>Що шукаю</h3><p>Віддалену роботу на 30–40 годин на тиждень: розробка, автоматизація, веб, AI-відео, моушн і 3D. Готовий виконати тестове завдання.</p></div>
   </div>
 </section>
 
 <section id="dev">
-  <h2>ШІ-розробка, боти й автоматизація</h2>
+  <h2>Програми, боти й автоматизація</h2>
   <p class="intro">Програми, які забирають ручну роботу: збирають дані, звіряють, рахують і надсилають готовий результат.</p>
   <div class="grid">
     <article class="work"><div class="media"><img class="fit" src="pricemon-1-app.jpg" width="984" height="634" loading="lazy" alt="Вікно програми для моніторингу цін"></div>
@@ -110,7 +111,7 @@ th{width:230px;padding-right:24px;font-weight:600}
       <h3>Інтерактивні шпалери для Wallpaper Engine</h3><p>Стрілки приладів показують навантаження компʼютера наживо.</p></article>
   </div>
   <ul class="list">
-    <li><strong>ШІ-аналіз роботи автосалону</strong>Зводить дані з CRM, телефонії та пошти, аналізує їх і надсилає керівнику звіт у Telegram. Працює, підтримую далі.</li>
+    <li><strong>Аналітика роботи автосалону</strong>Зводить дані з CRM, телефонії та пошти, аналізує їх і надсилає керівнику звіт у Telegram. Працює, підтримую далі.</li>
     <li><strong>Система ведення замовлень</strong>Збирає повідомлення, веде стан проєктів і готує чернетки відповідей через мовну модель. Надсилає їх лише людина.</li>
     <li><strong>MCP-сервер для покупок</strong>Прототип: асистент перетворює меню або план ремонту на кошик із товарами. Python, MCP SDK.</li>
     <li><strong>Збір каталогу товарів</strong>Парсер, що вивантажує товари в Excel та XML для Prom.ua і Хорошоп.</li>
@@ -197,9 +198,8 @@ th{width:230px;padding-right:24px;font-weight:600}
 <section id="stack">
   <h2>Інструменти</h2>
   <table>
-    <tr><th scope="row">ШІ-розробка</th><td>Claude Code, субагенти, хуки, MCP, інтеграція мовних моделей у процеси</td></tr>
     <tr><th scope="row">Програмування</th><td>Python, JavaScript, SQL, Google Apps Script</td></tr>
-    <tr><th scope="row">Боти й парсери</th><td>aiogram, Telethon, Playwright, Selenium, BeautifulSoup, робота з API</td></tr>
+    <tr><th scope="row">Боти й парсери</th><td>aiogram, Telethon, Playwright, Selenium, BeautifulSoup, робота з API, MCP</td></tr>
     <tr><th scope="row">Веб</th><td>Next.js, FastAPI, PostgreSQL, Supabase, Cloudflare, Vercel, WordPress, WooCommerce, OpenCart, Shopify</td></tr>
     <tr><th scope="row">Відео й зображення</th><td>Veo, Kling, Runway, Midjourney, Stable Diffusion, Nano Banana, After Effects, Premiere Pro, ffmpeg</td></tr>
     <tr><th scope="row">3D та ігри</th><td>Blender, Unity, Unreal Engine 5, Three.js, Roblox Studio</td></tr>
@@ -207,9 +207,14 @@ th{width:230px;padding-right:24px;font-weight:600}
   </table>
 </section>
 
-<div class="end">
+<div class="end" id="contact">
   <h2>Звʼязатися</h2>
-  <p>Відгуки замовників і повну історію робіт видно у <a href="https://freelancehunt.com/freelancer/vasiltitihai.html">профілі на Freelancehunt</a>. Для вакансій пишіть у відповідь на мій відгук: надішлю деталі по схожих проєктах і виконаю тестове.</p>
+  <p>Відгуки замовників і повну історію робіт видно у <a href="https://freelancehunt.com/freelancer/vasiltitihai.html">профілі на Freelancehunt</a>. Напишіть, і я надішлю деталі по схожих проєктах або виконаю тестове.</p>
+  <dl class="facts contacts">
+    <div><dt>Telegram</dt><dd><a href="https://t.me/TV_2035">@TV_2035</a></dd></div>
+    <div><dt>Телефон</dt><dd><a href="tel:+380667245612">+380 66 724 56 12</a></dd></div>
+    <div><dt>Пошта</dt><dd><a href="mailto:vasiltigaj@gmail.com">vasiltigaj@gmail.com</a></dd></div>
+  </dl>
 </div>
 </main>
 </body>
