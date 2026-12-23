@@ -242,7 +242,7 @@ const F=document.getElementById('flight'),W=F.querySelector('.word'),P=$('.pl',F
 P.forEach(p=>p.onclick=()=>cards[p.dataset.k].click());
 // тло: точки й каркасні тіла у 3D
 const C=document.getElementById('sky'),x=C.getContext('2d');let w,h,q;
-const size=()=>{q=Math.min(devicePixelRatio||1,1.5);w=innerWidth;h=innerHeight;C.width=w*q;C.height=h*q;x.setTransform(q,0,0,q,0,0)};size();addEventListener('resize',size);
+const size=()=>{q=Math.min(devicePixelRatio||1,1.5);w=document.documentElement.clientWidth;h=innerHeight;C.width=w*q;C.height=h*q;x.setTransform(q,0,0,q,0,0)};size();addEventListener('resize',size);
 // рядки слів і великі знаки на тлі
 const WORDS='Python API SQL Next.js TypeScript C++ FastAPI </> git push npm run build 0x5E2F STEP STL G-code PLC HMI SELECT * FROM async/await Playwright webhook 200 OK Blender render 4K 60 fps keyframe FreeCAD WebGL Unity UE5 docker JSON {id: 73} deploy localhost:3000 бот сайт модель монтаж парсер креслення тест реліз λ ∑ π'.split(' ');
 let rows=[];const strips=()=>{const s=w>700?19:15,L=Math.max(1500,w+500);rows=Array.from({length:9},(_,i)=>{const c=document.createElement('canvas');c.width=L*q;c.height=s*1.6*q;const y=c.getContext('2d');y.scale(q,q);y.font=`${i%3?500:700} ${s}px ui-monospace,Consolas,Menlo,monospace`;y.textBaseline='middle';let X=0;while(X<L){const o=WORDS[Math.random()*WORDS.length|0]+(Math.random()<.18?' /':''),W0=y.measureText(o).width;if(X+W0>L-8)break;const hot=Math.random()<.13;y.fillStyle=hot?'rgba(255,154,31,.95)':`rgba(190,205,225,${.25+Math.random()*.75})`;y.fillText(o,X,s*.8);X+=W0+s*1.3}return{c,L,h:s*1.6,v:(i%2?1:-1)*(9+i*3)}})};
