@@ -96,7 +96,7 @@ dl.tool{position:relative;padding:12px 24px}.tool div{position:relative;padding:
 @media(max-width:700px){.revs{grid-template-columns:minmax(0,1fr)}.mq{display:block;font-size:18px;line-height:1.4;margin-bottom:16px}}
 @media(prefers-reduced-motion:reduce){#pop,#pop.out{animation:none}.fl i{transition:none}}
 @media(max-width:960px){.caps{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.split,.end{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr);gap:22px;padding:30px 8px}.step .fl{margin:0}.step div+div{border:0}.step div{display:grid;grid-template-columns:78px 1fr;align-content:center}.step .fl{grid-row:span 2}}
-@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}h1{font-size:min(18.4vw,120px);margin-right:0}.txt{padding-bottom:20px}.me{justify-self:center;width:84%;margin:44px 0 0}nav{gap:2px clamp(9px,3.2vw,22px)}nav a:not(.logo):not(.sil){font-size:15px}nav .sil{order:1}nav a:not(.logo):not(.sil){order:3}nav .sil:after{content:none}.br1{flex-basis:100%;height:0;order:2}.c1{left:-6%}.c3{left:-6%}.chip{font-size:15px;padding:8px 11px}.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.num{grid-template-columns:1fr 1fr;gap:24px 0}.num div:first-child{grid-column:1/-1}.num div:nth-child(even){border:0}.two,.caps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}h1{font-size:min(18.4vw,120px);margin-right:0}.txt{padding-bottom:20px}.me{justify-self:center;width:84%;margin:44px 0 0}nav{gap:2px clamp(8px,2.9vw,22px)}nav a:not(.logo):not(.sil){font-size:clamp(12.5px,3.85vw,15px)}nav .sil{order:1}nav a:not(.logo):not(.sil){order:3}nav .sil:after{content:none}.br1{flex-basis:100%;height:0;order:2}.chip{font-size:clamp(13px,3.7vw,15px);padding:8px 10px;gap:7px}.c1{left:-9%;top:1%}.c2{right:-9%;top:1%}.c3{left:-5%;top:81%}.c4{right:-5%;top:81%}.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.num{grid-template-columns:1fr 1fr;gap:24px 0}.num div:first-child{grid-column:1/-1}.num div:nth-child(even){border:0}.two,.caps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:540px){.grid{grid-template-columns:minmax(0,1fr)}.end{padding:30px 22px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card>img{transition:none}}
 #sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
@@ -152,6 +152,9 @@ h1{white-space:nowrap}h1 span:not(.ln){display:inline-block}
 @media(max-width:700px){.imp:before,.imp:after,.imp b,.imp u{zoom:.75}}
 .js .num>div>svg,.js .num>div>dd{color:#7f8c9b;transition:color .9s ease,text-shadow .9s ease,filter .9s ease}.js .num>div.lit>svg,.js .num>div.lit>dd{color:var(--or)}.js .num>div.lit>svg{filter:drop-shadow(0 0 9px #ff9a1f99)}.js .num>div.lit>dd{text-shadow:0 0 26px #ff9a1f66}
 .js .end li svg{transition:filter .8s ease}.js .end li.lit svg{filter:drop-shadow(0 0 8px #ff9a1fcc)}
+.two article>div{position:relative;z-index:1}
+.js .two article img{scale:none;translate:none}
+@media(min-width:701px) and (max-width:960px){.c1,.c3{left:-4%}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
