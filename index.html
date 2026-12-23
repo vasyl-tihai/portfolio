@@ -166,7 +166,7 @@ h1{white-space:nowrap}h1 span:not(.ln){display:inline-block}
 <script>{const b=[...document.querySelectorAll('.tabs button')],c=[...document.querySelectorAll('.card')],d=document.getElementById('view'),o=document.getElementById('body');
 for(const x of b)x.onclick=()=>{for(const y of b)y.setAttribute('aria-pressed',y===x);for(const k of c)k.hidden=x.dataset.f!=='all'&&k.dataset.c!==x.dataset.f};
 for(const k of c)k.onclick=()=>{o.replaceChildren(k.querySelector('template').content.cloneNode(true));d.showModal();d.scrollTop=0;o.querySelector('video')?.play().catch(()=>{})};
-document.getElementById('close').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()};d.onclose=()=>o.replaceChildren()}</script>
+document.getElementById('close').onclick=()=>d.close();d.onclick=e=>{if(e.target===d)d.close()};d.onclose=()=>{if(!d.open)o.replaceChildren()}}</script>
 <script>(()=>{const R=document.documentElement;if(matchMedia('(prefers-reduced-motion:reduce)').matches){R.classList.remove('js');return}
 const $=(s,e=document)=>[...e.querySelectorAll(s)],cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 // поява блоків
