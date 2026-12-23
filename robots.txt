@@ -1,0 +1,26 @@
+# Сайт відкритий для пошуковиків і ШІ-асистентів
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+User-agent: Google-Extended
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: meta-externalagent
+User-agent: DuckDuckBot
+User-agent: DuckAssistBot
+User-agent: MistralAI-User
+User-agent: Amazonbot
+Allow: /
+
+Sitemap: https://tihai.com.ua/sitemap.xml
