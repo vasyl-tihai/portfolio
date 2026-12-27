@@ -2,7 +2,7 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-2NFhJp/zTerkH7g+c2EZvJVr5qI0CLFXCc3f0YpzXvg=' 'sha256-3pn3oqcaYDLrzmt2GNXWSsHN2p1kjXYX35bWt6VX5oI=' 'sha256-KHQOfiveuAa4A1fYmYUn07RTrLmkUbl0DlbdkVDlv9E=' 'sha256-Kwx4z3eLq3G/mk+O/eXU42P72qPhAp2tHlJPuBYtrgM=' 'sha256-ZYCdZQemFMMKeSoBZ1AOg32wSwTqtDyU3UR9Fy3TrUU=' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U=' 'sha256-y9MxOXag5OYSDTv6K8UYDf9GKj6gmQGxeicmJRhG8n0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-2NFhJp/zTerkH7g+c2EZvJVr5qI0CLFXCc3f0YpzXvg=' 'sha256-3pn3oqcaYDLrzmt2GNXWSsHN2p1kjXYX35bWt6VX5oI=' 'sha256-Kwx4z3eLq3G/mk+O/eXU42P72qPhAp2tHlJPuBYtrgM=' 'sha256-ZYCdZQemFMMKeSoBZ1AOg32wSwTqtDyU3UR9Fy3TrUU=' 'sha256-bHz3sF2KXFPIKo398AROm1WcRyLbGXseDh2hmftu3eg=' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U=' 'sha256-y9MxOXag5OYSDTv6K8UYDf9GKj6gmQGxeicmJRhG8n0='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Василь Тігай: розробка сайтів, програм, ботів та автоматизація</title>
 <meta name="description" content="Інженер програмного забезпечення: сайти й магазини, Telegram-боти, програми, автоматизація бізнесу та обладнання (ПЛК), 3D, відео. 73 проєкти, 9,95 з 10.">
@@ -174,13 +174,19 @@ h1{white-space:nowrap}h1 span:not(.ln){display:inline-block}
 .cm{position:absolute;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:radial-gradient(circle,#fff 0 25%,#ffd48acc 45%,#ff9a1f00 72%);pointer-events:none;z-index:6;opacity:0;will-change:transform}
 .js .card,.js .caps button,.js .rv{transition:border-color 1.4s ease,box-shadow 1.4s ease}.js .card .go{transition:border-color .9s ease,background .9s ease}.js .caps button>svg{color:#7f8c9b;stroke:currentColor;transition:color .8s ease,filter .8s ease}
 .js .card.lit,.js .caps button.lit,.js .rv.lit{border-color:#ff9a1f80;box-shadow:0 0 26px #ff9a1f1c}.js .card.lit .go{border-color:#ff9a1f99;background:#ff9a1f1c}.js .caps button.lit>svg{color:var(--or);filter:drop-shadow(0 0 9px #ff9a1f99)}
-.imp{position:absolute;left:0;top:0;width:0;height:0;opacity:0;pointer-events:none;will-change:transform}.imp:before,.imp:after,.imp b,.imp u{content:"";position:absolute;border-radius:50%}
-.imp:before{left:-46px;top:-46px;width:92px;height:92px;background:radial-gradient(circle,#ffb347b0,#ff9a1f44 35%,#ff9a1f00 70%);animation:ip 1.1s ease-in-out infinite alternate}
-.imp:after{left:-6px;top:-6px;width:12px;height:12px;background:#fff;box-shadow:0 0 12px #ffd48a;animation:ip 1.1s ease-in-out infinite alternate}
-.imp b{right:0;top:-4px;width:78px;height:8px;border-radius:100% 6px 6px 100%/50%;background:linear-gradient(90deg,#fff3d600,#fff3d6)}
-.imp u{left:-34px;top:-34px;width:68px;height:68px;border:1.6px solid #ffc978;box-sizing:border-box;animation:ir 1.6s ease-out infinite}
-@keyframes ip{from{transform:scale(.86)}to{transform:scale(1.12)}}@keyframes ir{from{transform:scale(.15);opacity:.8}to{transform:scale(1);opacity:0}}
-@media(max-width:700px){.imp:before,.imp:after,.imp b,.imp u{zoom:.75}}
+.imp{position:absolute;left:0;top:0;width:0;height:0;opacity:0;z-index:7;pointer-events:none;will-change:transform}.imp:before,.imp:after,.imp b,.imp s{content:"";position:absolute}
+/* ореол, ближнє світло, чотири промені, ядро */
+.imp:before{left:-95px;top:-95px;width:190px;height:190px;background:radial-gradient(circle closest-side,#ffbe6a7a,#ffad4a4d 12%,#ff9a1f26 30%,#ff9a1f0c 60%,#ff9a1f00);animation:ip 2.6s ease-in-out infinite alternate}
+.imp:after{left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 6px 1px #fff3d6,0 0 16px 3px #ffb347b3}
+.imp b,.imp s{left:-21px;top:-21px;width:42px;height:42px;background:#ffe2b0;clip-path:polygon(50% 0,53.5% 46.5%,100% 50%,53.5% 53.5%,50% 100%,46.5% 53.5%,0 50%,46.5% 46.5%);animation:is 3.4s ease-in-out infinite alternate}
+.imp s{scale:.5;opacity:.6;rotate:45deg;animation-duration:2.3s}
+@keyframes ip{from{transform:scale(.88)}to{transform:scale(1.1)}}@keyframes is{from{transform:rotate(-12deg) scale(.84)}to{transform:rotate(12deg) scale(1.12)}}
+@media(max-width:700px){.imp:before{transform-origin:50% 50%;zoom:.8}}
+/* вікно, повз яке пройшла зірка, лишається злегка підсвіченим */
+.js .wl{transition:border-color 1.4s ease,box-shadow 1.4s ease,transform .25s ease-out}
+.js .card.wl,.js .caps button.wl,.js .rv.wl,.js .edu.wl,.js .two article.wl,.js .end.wl,.js .tool.wl,.js .step.wl{border-color:#ff9a1f73;box-shadow:0 0 0 1px #ff9a1f26,0 0 36px #ff9a1f33,inset 0 0 44px #ff9a1f12}
+.js .tiles button.wl{border-color:#ff9a1f59;box-shadow:0 0 22px #ff9a1f26}
+.js .pl.wl{border-color:#ff9a1f99;box-shadow:0 0 0 1px #ff9a1f33,0 0 60px #ff9a1f40,0 40px 120px #000a}
 .js .num>div>svg,.js .num>div>dd{color:#7f8c9b;transition:color .9s ease,text-shadow .9s ease,filter .9s ease}.js .num>div.lit>svg,.js .num>div.lit>dd{color:var(--or)}.js .num>div.lit>svg{filter:drop-shadow(0 0 9px #ff9a1f99)}.js .num>div.lit>dd{text-shadow:0 0 26px #ff9a1f66}
 .js .end li svg{transition:filter .8s ease}.js .end li.lit svg{filter:drop-shadow(0 0 8px #ff9a1fcc)}
 .two article>div{position:relative;z-index:1}
@@ -219,6 +225,9 @@ h1{font-size:clamp(66px,min(9.6vw,10.6svh),130px);margin-top:clamp(6px,1.5svh,22
 dialog[open]{animation:dlg 1.8s ease-out}@keyframes dlg{40%{box-shadow:0 0 54px #ff9a1f3d}}
 .js .cols>div:not(.open) li:nth-child(n+6){display:none}.mr{margin-top:12px}.cols .open .mr,html:not(.js) .mr{display:none}
 .pl .orb{--bw:3px}
+
+/* планшет: меню й кнопка мови не налазять одне на одного */
+@media(min-width:701px) and (max-width:1080px){.bar{grid-template-columns:auto 1fr auto;gap:4px 10px}.nv{justify-content:center;gap:4px clamp(7px,1.7vw,22px);font-size:clamp(13.5px,1.9vw,17px)}nav .sil{padding:0 14px}.lang summary{padding:0 11px;gap:7px}}
 </style>
 <script>(()=>{const N=navigator;if(/bot|crawl|spider|slurp|lighthouse|preview|facebookexternal|whatsapp|telegram|google-|inspection/i.test(N.userAgent)||document.referrer.startsWith(location.origin+'/'))return;
 const S=['uk','en','de','fr','es','it'];let v=null;try{v=localStorage.getItem('lang')}catch{}
@@ -315,7 +324,7 @@ const orbit=e=>{if(!e||calm.matches||e.querySelector(':scope>.orb'))return;const
 const WIN='.card,.caps>button,.two article,.rv,.edu,.tool,.step,.cols>div,.num,.end';
 // поява блоків
 const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){const t=e.target;io.unobserve(t);t.classList.add('on');setTimeout(()=>t.classList.add('done'),1150+(parseInt(t.style.getPropertyValue('--d'))||0))}},{rootMargin:'0px 0px -8% 0px'});
-const put=(sel,cols)=>$(sel).forEach((e,i)=>{const c=i%cols,k=cols>1?(c/(cols-1)*2-1):0;e.dataset.r='';e.style.setProperty('--x',k*140+'px');e.style.setProperty('--y',-k*28+'deg');e.style.setProperty('--d',c*80+'ms');io.observe(e)});
+const put=(sel,cols)=>$(sel).forEach((e,i)=>{const c=i%cols,k=cols>1?(c/(cols-1)*2-1):0;e.dataset.r='';e.style.setProperty('--x',k*Math.min(140,innerWidth*.14)+'px');e.style.setProperty('--y',-k*28+'deg');e.style.setProperty('--d',c*80+'ms');io.observe(e)});
 const n=innerWidth>960?3:innerWidth>540?2:1;put('.card',n);put('.caps>button',n);put('.cols>div',n);put('.tiles>button',innerWidth>700?6:3);put('.two>*',innerWidth>700?2:1);put('.rv',1);put('.num,main h2,.tool,.split .edu,.step,.end',1);
 // нахил карток за курсором
 if(matchMedia('(hover:hover)').matches)for(const c of $('.card,.caps>button')){c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*14+'deg');c.style.setProperty('--rx',-((e.clientY-r.top)/r.height-.5)*12+'deg')});c.addEventListener('pointerleave',()=>{c.style.setProperty('--ry','0deg');c.style.setProperty('--rx','0deg')})}
@@ -353,13 +362,21 @@ const to=cl(-r.top/(r.height-h));cur+=(to-cur)*Math.min(1,last*.009);const full=
 const lead=cl(1-r.top/h),wz=cam-700*(1-lead);W.style.transform=`translate(-50%,-50%) translate3d(${-mx*30}px,${-my*20}px,${wz}px)`;W.style.opacity=cl(lead*2.4)*cl((760-cam)/500);W.style.visibility=cam>760?'hidden':'visible';const ST=[];
 P.forEach((p,i)=>{const z=cam-(i+1.9)*G,end=i===P.length-1,sd=end?0:i%2?1:-1,o=cl((lead-.7)/.3)*cl((z+2750)/900)*(end?1:cl((640-z)/330));p.style.visibility=o<=.01?'hidden':'visible';
 const far=cl(-z/1800),X=sd*V*(.2+.09*(1-far))-mx*40,Y=(end?0:[-.05,.07,.03,-.08][i%4]*h)-my*26;
-ST[i]={X,Y,z,o,a:(-sd*(10+22*far)+mx*3)/57.296,b:(my*-2+far*5)/57.296};if(o<=.01)return;if(z>-1050&&z<300){if(!p.orb){p.orb=1;orbit(p)}}else if(z<-1900)p.orb=0;p.style.transform=`translate(-50%,-50%) translate3d(${X}px,${Y}px,${z}px) rotateY(${-sd*(10+22*far)+mx*3}deg) rotateX(${my*-2+far*5}deg)`;p.style.opacity=o;p.style.zIndex=P.length-i;p.style.pointerEvents=z>-900?'auto':'none'});thread3(ST,cam,wz,+W.style.opacity*(cam>760?0:1),lead,cur);SK.style.opacity=cl((.93-cur)/.05);SK.style.visibility=cur>.93?'hidden':'visible'}
+ST[i]={X,Y,z,o,a:(-sd*(10+22*far)+mx*3)/57.296,b:(my*-2+far*5)/57.296};if(o<=.01)return;if(z>-1050&&z<300){if(!p.orb){p.orb=1;p.classList.add('wl');orbit(p)}}else if(z<-1900)p.orb=0;p.style.transform=`translate(-50%,-50%) translate3d(${X}px,${Y}px,${z}px) rotateY(${-sd*(10+22*far)+mx*3}deg) rotateX(${my*-2+far*5}deg)`;p.style.opacity=o;p.style.zIndex=P.length-i;p.style.pointerEvents=z>-900?'auto':'none'});thread3(ST,cam,wz,+W.style.opacity*(cam>760?0:1),lead,cur);SK.style.opacity=cl((.93-cur)/.05);SK.style.visibility=cur>.93?'hidden':'visible'}
 // Одна лінія зі стрілкою крізь усю сторінку. A — від імені до прольоту, B — від прольоту до контактів, у самому прольоті — нитка у 3D (thread3).
 const OR='#ff9a1f';
 const mkc=(cls,p)=>{const c=document.createElement('canvas');c.className=cls;c.setAttribute('aria-hidden','true');p.append(c);return[c,c.getContext('2d')]};
 const [cb,xb]=mkc('thl',document.body),[cf,xf]=mkc('thl top',document.body);
-// імпульс на кінці лінії: ядро, шлейф назад по лінії, кільце, що розходиться
-const head=(g,X,Y,a,s=1)=>{const n=performance.now(),b=1+.16*Math.sin(n*.007),u=n%1500/1500;g.save();g.translate(X,Y);g.scale(s,s);g.globalCompositeOperation='lighter';let r=g.createRadialGradient(0,0,0,0,0,46*b);r.addColorStop(0,'#ffb347b0');r.addColorStop(.35,'#ff9a1f44');r.addColorStop(1,'#ff9a1f00');g.fillStyle=r;g.fillRect(-60,-60,120,120);g.strokeStyle='#ffc978';g.globalAlpha=(1-u)*(1-u)*.7;g.lineWidth=1.6;g.beginPath();g.arc(0,0,6+30*u,0,7);g.stroke();g.globalAlpha=1;g.rotate(a);r=g.createLinearGradient(-78,0,8,0);r.addColorStop(0,'#fff3d600');r.addColorStop(1,'#fff3d6');g.fillStyle=r;g.beginPath();g.moveTo(-78,0);g.quadraticCurveTo(-14,-4.6,2,-4.6);g.arc(2,0,4.6,-1.571,1.571);g.quadraticCurveTo(-14,4.6,-78,0);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(0,0,5.2*b,0,7);g.fill();g.restore()};
+// зірка: м'який ореол, чотири промені, ядро; шлейф малюється окремо по пройдених точках
+const halo=(g,X,Y,s,a=1)=>{const r=g.createRadialGradient(X,Y,0,X,Y,92*s);for(const[o,c]of[[0,'#ffbe6a8c'],[.12,'#ffad4a5c'],[.3,'#ff9a1f2b'],[.6,'#ff9a1f0d'],[1,'#ff9a1f00']])r.addColorStop(o,c);g.globalAlpha=a;g.fillStyle=r;g.fillRect(X-92*s,Y-92*s,184*s,184*s);g.globalAlpha=1};
+const ray=(g,R,n)=>{g.beginPath();for(let k=0;k<4;k++){const a=k*Math.PI/2;g.lineTo(Math.cos(a)*R,Math.sin(a)*R);g.quadraticCurveTo(0,0,Math.cos(a+Math.PI/2)*R,Math.sin(a+Math.PI/2)*R)}g.fill()};
+const core=(g,X,Y,s)=>{const n=performance.now(),b=1+.12*Math.sin(n*.004);g.save();g.translate(X,Y);g.scale(s,s);g.globalCompositeOperation='lighter';halo(g,0,0,.3);g.rotate(Math.sin(n*.0009)*.22);g.fillStyle='#ffe2b0';ray(g,19*b);g.rotate(Math.PI/4);g.globalAlpha=.55;ray(g,9*b);g.globalAlpha=1;g.fillStyle='#fff';g.beginPath();g.arc(0,0,3.6,0,7);g.fill();g.restore()};
+// шлейф: від білого ядра до прозорого помаранчевого, ширина спадає плавно
+const tailOf=(g,p,s=1)=>{const n=p.length-1;if(n<1)return;g.save();g.lineCap='round';for(const[W,a,c,m]of[[12,.13,'#ff9a1f',3],[3,.8,'#ffe3b3',1]]){g.strokeStyle=c;for(let i=0;i<n;i+=m){const e=Math.min(n,i+m),f=e/n;g.globalAlpha=a*f*f;g.lineWidth=Math.max(.5,W*s*(.2+.8*f));g.beginPath();g.moveTo(p[i][0],p[i][1]);for(let k=i+1;k<=e;k++)g.lineTo(p[k][0],p[k][1]);g.stroke()}}g.restore()};
+// рамка вікна як шлях: точка на відстані s від лівого верхнього кута за годинниковою стрілкою
+const plen=r=>2*(r.w+r.h-4*r.r)+2*Math.PI*r.r,per=(r,s)=>{const R=r.r,q=Math.PI*R/2,L=plen(r);s=((s%L)+L)%L;for(let k=0;k<4;k++){const a=(k%2?r.h:r.w)-2*R;if(s<=a)return k===0?[r.x+R+s,r.y]:k===1?[r.x+r.w,r.y+R+s]:k===2?[r.x+r.w-R-s,r.y+r.h]:[r.x,r.y+r.h-R-s];s-=a;if(s<=q){const A=-Math.PI/2+k*Math.PI/2+s/(R||1),X=k===0||k===1?r.x+r.w-R:r.x+R,Y=k===0||k===3?r.y+R:r.y+r.h-R;return[X+Math.cos(A)*R,Y+Math.sin(A)*R]}s-=q}return[r.x+R,r.y]};
+const near1=(r,x,y)=>{const L=plen(r);let b=0,m=1e9;for(let s=0;s<L;s+=4){const c=per(r,s),d=(c[0]-x)**2+(c[1]-y)**2;if(d<m){m=d;b=s}}return b};
+let WL=[],LS=[0,0,-1e9];
 const pos=e=>{let X=0,Y=0,n=e;while(n){X+=n.offsetLeft;Y+=n.offsetTop;n=n.offsetParent}return{x:X,y:Y,w:e.offsetWidth,h:e.offsetHeight}};
 const smooth=(p,step=6)=>{const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],d=p[i+2]||c,L=Math.hypot(c.x-b.x,c.y-b.y),n=Math.max(2,Math.ceil(L/step)),d1=Math.hypot(b.x-a.x,b.y-a.y)||1,d3=Math.hypot(d.x-c.x,d.y-c.y)||1,k1=Math.min(L/(d1+L),.5)*1,k3=Math.min(L/(d3+L),.5)*1;
 const m1=[(c.x-a.x)*k1,(c.y-a.y)*k1],m2=[(d.x-b.x)*k3,(d.y-b.y)*k3];for(let j=0;j<n;j++){const t=j/n,t2=t*t,t3=t2*t,A=2*t3-3*t2+1,B=t3-2*t2+t,C=-2*t3+3*t2,E=t3-t2;o.push({z:b.z+(c.z-b.z)*C,x:A*b.x+B*m1[0]+C*c.x+E*m2[0],y:A*b.y+B*m1[1]+C*c.y+E*m2[1],m:c.m,i:j?-1:i})}}const z=p[p.length-1];o.push({...z,i:p.length-1});return o};
@@ -376,15 +393,24 @@ turn(L,x0,yb,tx,ty,m='b',hd,far=70){if(hd){const b=pos(hd),X=9,T=b.y-4,B=b.y+b.h
 done(){const s=this.s=smooth(this.p),n=s.length;for(let k=this.even?3:0;k<3;k++){const o=s.map(v=>[v.x,v.y]);for(let i=0;i<n;i++){const r=Math.min(5,i,n-1-i);let x=0,y=0;for(let j=i-r;j<=i+r;j++){x+=o[j][0];y+=o[j][1]}s[i].x=x/(2*r+1);s[i].y=y/(2*r+1)}}let L=0;for(let i=0;i<n;i++){if(i)L+=Math.hypot(s[i].x-s[i-1].x,s[i].y-s[i-1].y);s[i].l=L;for(const c of this.cut)if(Math.hypot(s[i].x-c.x,s[i].y-c.y)<c.r)s[i].m='n';if(s[i].i>=0)for(const h of this.hits)if(h.i===s[i].i)h.l=L}
 this.len=L;const nb=s.map((v,i)=>{const a=s[Math.max(0,i-1)],b=s[Math.min(n-1,i+1)];return nib(b.x-a.x,b.y-a.y)});for(let i=0;i<n;i++){let S=0,c=0;for(let j=Math.max(0,i-5);j<=Math.min(n-1,i+5);j++){S+=nb[j];c++}s[i].w=this.even?3:Math.round(S/c*7)}let mx=-1e9,last=0;const key=new Float64Array(n);for(let i=0;i<n;i++)if(s[i].y>mx){for(let j=last+1;j<i;j++)key[j]=mx+(s[i].y-mx)*(s[j].l-s[last].l)/(s[i].l-s[last].l||1);mx=key[i]=s[i].y;last=i}for(let j=last+1;j<n;j++)key[j]=mx+(j-last)*.02;
 for(const[i0,i1,a,b]of this.keys){const p=s.findIndex(v=>v.i===i0),r=s.findIndex(v=>v.i===i1);for(let j=p;j<=r;j++)key[j]=a+(b-a)*(s[j].l-s[p].l)/(s[r].l-s[p].l||1)}for(let i=1;i<n;i++)key[i]=Math.max(key[i],key[i-1]);
-const R=70,c=new Float64Array(n+1);for(let i=0;i<n;i++)c[i+1]=c[i]+key[i];for(let i=0;i<n;i++){const r=Math.min(R,i,n-1-i);s[i].k=(c[i+r+1]-c[i-r])/(2*r+1)}return this}
+const R=70,c=new Float64Array(n+1);for(let i=0;i<n;i++)c[i+1]=c[i]+key[i];for(let i=0;i<n;i++){const r=Math.min(R,i,n-1-i);s[i].k=(c[i+r+1]-c[i-r])/(2*r+1)}this.wrap();return this}
+wrap(){const s=this.s,n=s.length;this.win=[];for(const r of WL){let a=-1,o=0,f=0,z=0;const end=i=>{if(a>=0&&z-a>4&&f<(z-a)*.5){const A=s[a],B=s[z],p0=near1(r,A.x,A.y),L=plen(r);let d=near1(r,B.x,B.y)-p0;d-=Math.round(d/L)*L;if(Math.abs(Math.abs(d)-L/2)<L*.06){const S=this.sd=-(this.sd||1);if(Math.sign(d)!==S)d+=S*L}if(Math.abs(d)<(B.l-A.l)*3.5+20){this.win.push({r,e:r.e,l0:A.l,l1:B.l,p0,d});r.e.star=1}}a=-1;f=0};
+for(let i=0;i<n;i++){const v=s[i],q=v.x>r.x&&v.x<r.x+r.w&&v.y>r.y&&v.y<r.y+r.h;if(q){if(a<0)a=i;z=i;if(v.m==='f')f++}else if(a>=0&&i-z>8)end()}end()}this.win.sort((a,b)=>a.l0-b.l0);
+// заокруглений слід: заходить у проміжок до середини, щоб між вікнами не було гострих кутів
+const g=this.hide?0:14,V=this.win;V.forEach((v,i)=>{const A=V[i-1],B=V[i+1];v.g0=A?Math.min(g,Math.max(0,v.l0-A.l1)/2):g;v.g1=B?Math.min(g,Math.max(0,B.l0-v.l1)/2):g;const a=v.l0-v.g0,b=v.l1+v.g1,n=Math.max(4,Math.ceil((b-a+Math.abs(v.d))/8));v.t=Array.from({length:n+1},(_,k)=>{const l=a+(b-a)*k/n;return[l,...this.sp(l)]});for(const q of s)if(q.l>a&&q.l<v.l0||q.l>v.l1&&q.l<b)q.m='n'})}
+sp(l){let x=0,y=0;for(const d of[-12,-6,0,6,12]){const c=this.sq(l+d);x+=c[0];y+=c[1]}return[x/5,y/5]}
+// де зірка, коли лінія пройшла l: на рамці вікна або на самій лінії
+sq(l){for(const v of this.win)if(l>=v.l0&&l<=v.l1)return per(v.r,v.p0+v.d*(l-v.l0)/(v.l1-v.l0||1));const s=this.s;let a=0,b=s.length-1;l=cl(l,0,this.len);while(b-a>1){const m=a+b>>1;s[m].l<=l?a=m:b=m}const f=(l-s[a].l)/(s[b].l-s[a].l||1);return[s[a].x+(s[b].x-s[a].x)*f,s[a].y+(s[b].y-s[a].y)*f]}
 at(k){const s=this.s;let a=0,b=s.length-1;if(k<=s[0].k)return 0;if(k>=s[b].k)return this.len;while(b-a>1){const m=a+b>>1;s[m].k<=k?a=m:b=m}return s[a].l+(s[b].l-s[a].l)*(k-s[a].k)/(s[b].k-s[a].k||1)}
-draw(T,H){const s=this.s,l=this.l;if(l<=1){if(this.im)this.im.style.opacity=0;return}for(const m of['b','f']){const g=m==='b'?xb:xf,gl=new Path2D,B=Array.from({length:17},()=>new Path2D);let on=-1;for(let i=1;i<s.length&&s[i-1].l<l;i++){const a=s[i-1],b=s[i];if(b.m!==m||(a.y<T-20&&b.y<T-20)||(a.y>T+H+20&&b.y>T+H+20)){on=-1;continue}const f=Math.min(1,(l-a.l)/(b.l-a.l||1)),X=a.x+(b.x-a.x)*f,Y=a.y+(b.y-a.y)*f-T;if(on<0)gl.moveTo(a.x,a.y-T);if(on!==b.w)B[b.w].moveTo(a.x,a.y-T);gl.lineTo(X,Y);B[b.w].lineTo(X,Y);on=b.w}
+draw(T,H){const s=this.s,l=this.l;if(l<=1){if(this.im){const R=this.go&&this.mix>0&&this.rest;this.im.style.opacity=R?1:0;if(R)this.im.style.transform=`translate(${R[0]}px,${R[1]}px)`}return}for(const m of['b','f']){const g=m==='b'?xb:xf,gl=new Path2D,B=Array.from({length:17},()=>new Path2D);let on=-1;for(let i=1;i<s.length&&s[i-1].l<l;i++){const a=s[i-1],b=s[i];if(b.m!==m||(a.y<T-20&&b.y<T-20)||(a.y>T+H+20&&b.y>T+H+20)){on=-1;continue}const f=Math.min(1,(l-a.l)/(b.l-a.l||1)),X=a.x+(b.x-a.x)*f,Y=a.y+(b.y-a.y)*f-T;if(on<0)gl.moveTo(a.x,a.y-T);if(on!==b.w)B[b.w].moveTo(a.x,a.y-T);gl.lineTo(X,Y);B[b.w].lineTo(X,Y);on=b.w}
 g.strokeStyle='#ff9a1f1f';g.lineWidth=this.gw||9;g.stroke(gl);g.strokeStyle=OR;B.forEach((q,i)=>{g.lineWidth=(1.3+i*.42)*(w>700?1:.85);g.stroke(q)})}
-const im=this.im;if(!im)return;if(this.hide&&l>this.len-8){im.style.opacity=0;return}let i=1;while(i<s.length-1&&s[i].l<l)i++;const a=s[Math.max(0,i-2)],b=s[Math.min(s.length-1,i+1)],c=s[i-1],d=s[i],f=(l-c.l)/(d.l-c.l||1);im.style.opacity=1;im.style.zIndex=d.m==='b'?-1:7;im.style.transform=`translate(${c.x+(d.x-c.x)*f}px,${c.y+(d.y-c.y)*f}px) rotate(${Math.atan2(b.y-a.y,b.x-a.x)}rad)`}
-run(k,dt){const I=this.intro||0;if(this.l<I){this.now=0;if(this.go())this.l=Math.min(I,this.l+dt*this.v*(scrollY>this.fast?5:1));if(this.l>this.sr*.8)this.nm.classList.add('on')}else{const t=Math.max(I,this.at(k));if(this.now){this.l=t;this.now=0}else{let v=(t-this.l)*Math.min(1,dt*.0055);if(this.slow&&v>0)v=Math.min(v,Math.max(this.slow-this.l,dt*.5));this.l+=v}if(Math.abs(t-this.l)<.4)this.l=t}for(const h of this.hits){const on=this.l>=h.l-6&&this.l>1;if(on!==h.on){h.on=on;h.e.classList.toggle(h.c,on);if(on){const W=h.e.closest(WIN);if(W&&!W.wrap){W.wrap=1;orbit(W);setTimeout(()=>W.wrap=0,9e3)}}}}}}
+// слід на рамці: поки зірка поруч, яскравіший, далі лишається легким
+xf.strokeStyle='#ffb347';for(const v of this.win){if(l<=v.l0||v.r.y>T+H||v.r.y+v.r.h<T)continue;const q=new Path2D,a=1-cl((l-v.l1)/700)*.72;let on=0;for(const c of v.t){if(c[0]>l)break;on?q.lineTo(c[1],c[2]-T):q.moveTo(c[1],c[2]-T);on=1}for(const[W,o]of[[9,.13],[1.8,.85]]){xf.globalAlpha=o*a;xf.lineWidth=W;xf.stroke(q)}}xf.globalAlpha=1;
+const im=this.im;if(!im)return;if(this.hide&&l>this.len-8){im.style.opacity=0;return}const TL=Math.min(w>700?190:130,l),pt=[];for(let i=0;i<=15;i++){const c=this.sp(l-TL*(1-i/15));pt.push([c[0],c[1]-T])}tailOf(xf,pt,w>700?1:.9);const c=pt[15],m=this.mix||0,e=m*m*(3-2*m),R=this.rest||c;im.style.opacity=1;const X=c[0]+(R[0]-c[0])*e,Y=c[1]+T+((this.rest?R[1]:c[1]+T)-c[1]-T)*e;im.style.transform=`translate(${X}px,${Y}px)`;LS=[X,Y,performance.now()]}
+run(k,dt){const I=this.intro||0;if(this.rest&&this.l>1&&this.mix>0){this.mix=Math.max(0,this.mix-dt/(this.mt||900));dirty=1}if(this.l<I){this.now=0;if(this.go())this.l=Math.min(I,this.l+dt*this.v*(scrollY>this.fast?5:1));if(this.l>this.sr*.8)this.nm.classList.add('on')}else{const t=Math.max(I,this.at(k));if(this.now){this.l=t;this.now=0}else{let v=(t-this.l)*Math.min(1,dt*.0055);if(this.slow&&v>0)v=Math.min(v,Math.max(this.slow-this.l,dt*.5));if(Math.abs(t-this.l)<2600){const m=dt*3;v=cl(v,-m,m)}this.l+=v}if(Math.abs(t-this.l)<.4)this.l=t}for(const v of this.win)if(!v.on&&this.l>v.l0+2&&this.l>1){v.on=1;v.e.classList.add('wl')}for(const h of this.hits){const on=this.l>=h.l-6&&this.l>1;if(on!==h.on){h.on=on;h.e.classList.toggle(h.c,on);if(on){const W=h.e.closest(WIN);if(W&&!W.star&&!W.wrap){W.classList.add('wl');W.wrap=1;orbit(W);setTimeout(()=>W.wrap=0,9e3)}}}}}}
 const rowsOf=(a,g=60,d0=1)=>{const r=[];for(const e of a){const b=pos(e),q=r.find(z=>Math.abs(z.y-b.y)<g);q?q.a.push([e,b]):r.push({y:b.y,a:[[e,b]]})}r.sort((m,n)=>m.y-n.y);r.forEach((q,i)=>{q.d=i%2?-d0:d0;q.a.sort((m,n)=>(m[1].x-n[1].x)*q.d)});return r};
 let A,Bp,BR=[],docH,top0=-1,dirty=1;
-function build(){const oa=A&&{l:A.l,i:A.intro},ob=Bp?.l>0;for(const q of[A,Bp,...BR])if(q)for(const z of q.hits)z.e.classList.remove(z.c);const q$=s=>document.querySelector(s);docH=Math.max(document.body.offsetHeight,h*2);const fp=pos(F),big=w>700,PI=Math.PI;
+function build(){const oa=A&&{l:A.l,i:A.intro},ob=Bp?.l>0;for(const q of[A,Bp,...BR])if(q)for(const z of q.hits)z.e.classList.remove(z.c);const q$=s=>document.querySelector(s);docH=Math.max(document.body.offsetHeight,h*2);const fp=pos(F),big=w>700,PI=Math.PI;WL=$(WIN+',.tiles>button').filter(e=>e.offsetParent).map(e=>{e.star=0;const p=pos(e);return{...p,e,r:Math.min(parseFloat(getComputedStyle(e).borderTopLeftRadius)||14,p.h/2)}});
 // A: товста лінія від галстука навколо портрета, біля After Effects тоншає, заходить за табло
 A=new Path;A.even=1;A.gw=15;const me=pos(q$('.me')),cx=me.x+me.w/2,cy=me.y+me.h*.49,R=me.w*.53+2,ch=$('.chip'),nm=pos(q$('.num')),nd=$('.num>div');nud.style.setProperty('--nx',cx-nm.x+'px');
 const cy0=e=>{const p=pos(e);return Math.asin(cl((p.y+p.h/2-cy)/R,-1,1))},HT=ch.map(c=>{const p=pos(c);return[c,p.x+p.w/2<cx?PI-cy0(c):2*PI+cy0(c)]}).sort((a,b)=>a[1]-b[1]),a0=100*PI/180,a1=438*PI/180,N=85;let hk=0;
@@ -394,6 +420,7 @@ A.bz([ex,ey,ex-(ex-rx)*.45,ey+(ex-rx)*.1,rx+(ex-rx)*.35,ry-4,rx,ry]);[...nd].rev
 A.bz([rx,ry,rx-10,ry+1,xe+12,ye-(ye-ry)*.4,xe,ye]);A.hide=1;A.pn=nm;A.done();A.intro=A.s.find(v=>v.i===qi).l;
 {const tk=big?14:11,s0=A.s.find(v=>v.i===Math.round(N*(372-100)/338)).l,s1=A.s.find(v=>v.i===Math.round(N*(420-100)/338)).l,sr=A.s.find(v=>v.i===N).l;for(const v of A.s){const u=cl((v.l-s0)/(s1-s0));v.w=Math.round(tk+(3-tk)*u*u*(3-2*u));if(v.l<=A.intro+1)v.k=-1e6+v.l}A.v=sr/4300;A.sr=sr;A.nm=q$('.num')}
 A.fast=nm.y-h*.35;A.go=()=>performance.now()>650&&scrollY+h*.85>me.y+me.h*.3;
+if(!big){const n=pos(q$('h1'));A.rest=[Math.min(w-44,n.x+w*.76),n.y+n.h*.74];A.mix=oa&&oa.l>1?0:1}
 if(oa){if(oa.l<oa.i)A.l=oa.l/oa.i*A.intro;else{A.l=A.intro;A.now=1}}
 // Bp: від останньої роботи прольоту до контактів
 const Z=Bp=new Path,h2=id=>q$('#'+id+' h2'),bot=e=>{const p=pos(e);return p.y+p.h};BR=[];
@@ -436,12 +463,12 @@ if(side2)Z.bz([RT-90,yu,ix+90,yu,sx-16,yu+8,sx-6,iy[0]-34],'f');else Z.bz([RT-90
 iy.forEach((y,i)=>{for(let a=i?0:-10;a<=360;a+=20){const r=a*PI/180;Z.to(ix-rX*Math.cos(r)*(a>330?1.06:1),y+rY*Math.sin(r),'f');if(a===90||a===100)Z.hit(ct[i])}});
 if(side2){const p=Z.p.at(-1),bx=bp.x+bp.w,by=bp.y+bp.h/2;Z.bz([p.x,p.y,p.x-2,p.y+30,bx+58,by+34,bx+4,by],'f').hit(bt)}
 Z.keys.push([kc,Z.p.length-1,last.y+last.h*.6,Math.min(docH-h*.02,iy[2]+pt*.9)]);Z.done();Z.slow=Z.s.find(v=>v.i===kc).l+120;
-A.im=IM[0];Bp.im=IM[1];Bp.now=ob;dirty=1}
-const IM=[0,1].map(()=>{const e=document.createElement('i');e.className='imp';e.setAttribute('aria-hidden','true');e.innerHTML='<b></b><u></u>';document.body.append(e);return e});
+window.__paths=[A,Bp];A.im=IM[0];Bp.im=IM[1];Bp.now=ob;dirty=1}
+const IM=[0,1].map(()=>{const e=document.createElement('i');e.className='imp';e.setAttribute('aria-hidden','true');e.innerHTML='<b></b><s></s>';document.body.append(e);return e});
 const CM=Array.from({length:12},(_,i)=>{const e=document.createElement('i');e.className='cm';e.setAttribute('aria-hidden','true');document.body.append(e);return e});
 function comet(){const p=Bp.l>1?Bp:A,s=p.s,R=Math.min(1500,p.l),L=p.l-R+performance.now()*.5%(R+260);CM.forEach((e,i)=>{const l=L-i*11;let a=0,b=s.length-1,v=null;if(p.l>40&&l>0&&l<p.l){while(b-a>1){const m=a+b>>1;s[m].l<=l?a=m:b=m}v=s[b]}const ok=v&&v.m==='f'&&v.y>scrollY-20&&v.y<scrollY+h+20;e.style.opacity=ok?(1-i/12)*.95:0;if(ok)e.style.transform=`translate(${v.x}px,${v.y}px) scale(${1-i*.065})`})}
 const HH=()=>h*2;function csize(){for(const c of[cb,cf]){c.width=w*q;c.height=HH()*q;c.style.height=HH()+'px'}xb.setTransform(q,0,0,q,0,0);xf.setTransform(q,0,0,q,0,0);top0=-1}
-function line(dt){comet();const y=scrollY,end=docH-h,near=cl(1-(end-y)/(h*.9)),k=y+h*(.6+.42*near),a=A.l,b=Bp.l;A.run(k,dt);const kb=y+h>Bp.s[0].y?k:0;if(kb||b>0)Bp.run(kb,dt);for(const q of BR){const l=q.l;q.run(k,dt);if(q.l!==l)dirty=1}
+function line(dt){comet();const y=scrollY,end=docH-h,near=cl(1-(end-y)/(h*.9)),k=y+h*(.6+.42*near),a=A.l,b=Bp.l;A.run(k,dt);const kb=y+h>Bp.s[0].y?k:0;if(kb||b>0)Bp.run(kb,dt);if(b<=1&&Bp.l>1&&performance.now()-LS[2]<300){Bp.rest=[LS[0],LS[1]];Bp.mix=1;Bp.mt=420}for(const q of BR){const l=q.l;q.run(k,dt);if(q.l!==l)dirty=1}
 if(top0<0||y<top0+h*.1&&top0>0||y+h>top0+HH()-h*.1&&top0<docH-HH()-1){top0=Math.round(Math.max(0,Math.min(docH-HH(),y-h*.5)));cb.style.top=cf.style.top=top0+'px';dirty=1}
 if(a!==A.l||b!==Bp.l||dirty){dirty=0;for(const g of[xb,xf]){g.clearRect(0,0,w,HH());g.lineCap=g.lineJoin='round'}for(const p of[A,Bp,...BR])p.draw(top0,HH())}}
 // нитка у прольоті: лоза навколо слова, далі крізь кожну роботу інакше
@@ -467,6 +494,7 @@ const CP=[[[.25,-.74],[-.3,-.68],[-.64,-.34],[-.66,.12],[-.44,.42],[0,.40],[.56,
 [[.74,.86],[.5,.66],[.1,.61],[-.3,.55],[-.47,.43],[-.575,.15],[-.59,-.05],[-.5,-.27],[-.3,-.42],[0,-.54],[.4,-.62],[.72,-.68]],
 [[.76,-1.14],[.9,-.96],[.89,-.76],[.7,-.62],[.3,-.53],[-.15,-.44],[-.5,-.36],[-.6,-.22],[-.5,-.08],[0,.08],[.26,.3],[.33,.43]]];
 function stroke3(g,p,al){{let on=0;g.beginPath();for(const v of p){if(v[2]>430||v[2]<-1900){on=0;continue}on?g.lineTo(v[0],v[1]):g.moveTo(v[0],v[1]);on=1}g.strokeStyle=OR;g.globalAlpha=al*.12;g.lineWidth=w>700?9:6;g.stroke()}for(let i=0;i<p.length-1;i+=4){const e=p.slice(i,i+5),m=e[e.length>>1],o=al*cl((m[2]+2700)/800)*cl((620-m[2])/300);if(o<.02||e.length<2)continue;g.beginPath();e.forEach((v,j)=>j?g.lineTo(v[0],v[1]):g.moveTo(v[0],v[1]));const z=e[e.length-1],L=cl(3*m[3],1.1,7)*(w>700?1:.62)*(.5+.75*nib(z[0]-e[0][0],z[1]-e[0][1]));g.lineCap=o<.98?'butt':'round';g.strokeStyle=OR;g.globalAlpha=o;g.lineWidth=L;g.stroke()}g.globalAlpha=1}
+let SP=null;
 function thread3(st,cam,wz,wo,lead,raw){yb.clearRect(0,0,w,h);yf.clearRect(0,0,w,h);yb.lineCap=yf.lineCap=yb.lineJoin=yf.lineJoin='round';let H=null;const last=p=>{if(p.length>2){const a=p[p.length-3],b=p[p.length-1];H=[b[0],b[1],Math.atan2(b[1]-a[1],b[0]-a[0]),b[3],b[2]]}};
 const LD=Math.max(.62,Math.min(.88,1-pos(F).y/h+.05)),hp=A.l<A.len-9?0:cl((lead-LD)/(.94-LD))*.25+cl(cam/120)*.75,now=performance.now(),sway=[-mx*30,-my*20],wp=v=>{const k=Math.sin(now*.0011+v.l*.0042)*EM*.014;return[...PR(v.x+sway[0],v.y+sway[1]+k,wz+v.z),v.m]};
 const n=P.length;
@@ -480,8 +508,9 @@ const S=[],G={};for(let k=0;k<C.length-1;k++){const b=C[k],c=C[k+1],a=C[k-1]||b,
 for(let k=0;k<2;k++){const N=S.length,R=w>700?4:6,c=[0,1,2].map(m=>{const o=new Float64Array(N+1);for(let i=0;i<N;i++)o[i+1]=o[i]+S[i][m];return o});for(let i=0;i<N;i++){const r=Math.min(R,i,N-1-i);for(let m=0;m<3;m++)S[i][m]=(c[m][i+r+1]-c[m][i-r])/(2*r+1)}}
 const pr=id=>id===-.5?cl((cam-120)/795):id<0?1:id%1?cl((st[id-.5].z+650)/350):cl((st[id].z+1650)/1000),p=[];for(const q of S){const g=pr(q.id);if(g<=0||q.l>g*G[q.id]+.5)break;if(q.id>=0||q.id===-.5)p.push(PR(q[0],q[1],q[2]))}
 if(p.length>2){if(st.some(s=>s.z<640&&s.z>-1900&&s.o>.02&&s.o<.99))stroke3(yb,p,1);stroke3(yf,p,1);last(p);far=1}}
-const hd=()=>{if(H&&hp>0&&!(st[n-1].z>-175))head(yf,H[0],H[1],H[2],cl(H[3]*1.25,.45,1.7)*(w>700?1:.75))};
-if(far){hd();hid()}
+const show=H=>{if(!H||hp<=0||Bp.l>1||st[n-1].z>-175){SP=null;return}let[X,Y]=H;for(let i=0;i<n;i++){const s=st[i];if(!s||s.o<.3||s.z>560)continue;const[pw,ph]=PS[i],c=[[-.5,-.5],[.5,-.5],[.5,.5],[-.5,.5]].map(([u,v])=>PR(...loc(s,u*pw,v*ph,0))),mxx=(c[0][0]+c[1][0]+c[2][0]+c[3][0])/4,myy=(c[0][1]+c[1][1]+c[2][1]+c[3][1])/4;let dx=X-mxx,dy=Y-myy;if(Math.hypot(dx,dy)<1)dy=1;let k=1e9;for(let j=0;j<4;j++){const a=c[j],b=c[(j+1)%4],ex=b[0]-a[0],ey=b[1]-a[1],D=dx*ey-dy*ex;if(Math.abs(D)<1e-6)continue;const T=((a[0]-mxx)*ey-(a[1]-myy)*ex)/D,U=((a[0]-mxx)*dy-(a[1]-myy)*dx)/D;if(T>0&&U>=0&&U<=1)k=Math.min(k,T)}if(k>1&&k<1e8){X=mxx+dx*k;Y=myy+dy*k;break}}
+X=cl(X,20,w-20);Y=cl(Y,24,h-24);const Oy=Math.max(scrollY,pos(F).y);if(!SP||now-SP.t>300){const r=now-LS[2]<300;SP={x:cl(r?LS[0]:X,-40,w+40),y:cl(r?LS[1]-Oy:Y,-40,h+40),q:[],t:now-16}}const D=Math.min(45,now-SP.t),ux=X-SP.x,uy=Y-SP.y,U=Math.hypot(ux,uy)||1,f=Math.min(1-Math.exp(-D*.011),(D*1.5+3)/U);SP.t=now;SP.x+=ux*f;SP.y+=uy*f;LS=[SP.x,SP.y+Oy,now];SP.q.push([SP.x,SP.y]);if(SP.q.length>20)SP.q.shift();SP.s=cl(H[3]*1.2,.7,1.35)*(w>700?1:.9);window.__star=[SP.x,SP.y,now]};
+if(far){show(H);if(SP)halo(yf,SP.x,SP.y,SP.s*1.15);hid();if(SP){tailOf(yf,SP.q,SP.s);core(yf,SP.x,SP.y,SP.s)}}
 if(hp>0&&wo>.01){const oy=Math.max(scrollY,pos(F).y),z0=A.s[A.s.length-1],E=wp(WP[0]),sx=z0.x,sy=z0.y-oy,Dy=Math.max(EM*.5,E[1]-sy),big=w>700;
 // одна дуга Безьє від низу табло до хвилі під словом; у точці стику спільна дотична, тож зламу немає
 const c1x=E[0]+(sx-E[0])*.45,c1y=sy+Dy*.06,c2x=E[0],c2y=E[1]-Dy*.56,N0=40,pl=[];let ll=0;
@@ -494,7 +523,7 @@ for(let i=0;i<pt.length-1;i+=2){const e=pt.slice(i,i+3),c=e[1],g=c[4]==='b'?yb:y
 for(const[ph,o,A]of[[0,.5,.075],[2.4,.26,.12]]){yf.beginPath();wt.forEach((c,i)=>{const y=c[1]+Math.sin(c[6]*.0052*(171/EM)+now*.0009+ph)*EM*A*Math.sin(Math.PI*cl(c[6]/WP.len))*cl((l-c[6])/120)*c[3];i?yf.lineTo(c[0],y):yf.moveTo(c[0],y)});yf.globalAlpha=wo*o;yf.lineWidth=1.2;yf.strokeStyle='#ffc978';yf.stroke()}
 const run=(now*.42*k0)%(WP.len*.62),tail=EM*.95;for(let c=0;c<2;c++){const hd=run+c*WP.len*.62;if(hd>l+tail)break;for(let i=1;i<pt.length;i++){const d=hd-pt[i][6];if(d<0||d>tail)continue;const a=pt[i-1],b=pt[i],g=b[4]==='b'?yb:yf,f=1-d/tail;g.beginPath();g.moveTo(a[0],a[1]);g.lineTo(b[0],b[1]);g.strokeStyle='#fff3d6';g.globalAlpha=wo*f*f;g.lineWidth=(1+3.2*f*k0)*b[3];g.stroke()}}
 yb.globalAlpha=yf.globalAlpha=1;if(pt.length>2)last(pt);{const n=A.pn;yf.globalCompositeOperation='destination-out';yf.fillStyle='#000';yf.beginPath();yf.roundRect?yf.roundRect(n.x,n.y-oy,n.w,n.h,14):yf.rect(n.x,n.y-oy,n.w,n.h);yf.fill();yf.globalCompositeOperation='source-over'}WP.at.forEach(([e,L])=>e.classList.toggle('on',pre===1&&l>L))}else WP.at.forEach(([e])=>e.classList.remove('on'))}else if(wo<=.01||hp<=0)WP.at.forEach(([e])=>e.classList.remove('on'));
-if(!far)hd()}
+if(!far){show(H);if(SP){halo(yf,SP.x,SP.y,SP.s*1.15);tailOf(yf,SP.q,SP.s);core(yf,SP.x,SP.y,SP.s)}}}
 let tm;const rebuild=()=>{clearTimeout(tm);tm=setTimeout(()=>{csize();tsize();build()},60)};csize();tsize();build();addEventListener('resize',rebuild);document.fonts?.ready.then(rebuild);addEventListener('load',rebuild);new ResizeObserver(()=>{if(Math.max(document.body.offsetHeight,h*2)!==docH)rebuild()}).observe(document.body);$('.tabs button').forEach(b=>b.addEventListener('click',rebuild));
 
 const vis=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));$('.live').forEach(e=>vis.observe(e));
